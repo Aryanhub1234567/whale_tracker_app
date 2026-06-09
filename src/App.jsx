@@ -230,7 +230,7 @@ export default function App() {
             />
 
             <h1 className="text-xl font-bold tracking-tight text-slate-950 text-left">
-              WHALE TRACKER
+              WALLET TRACKER
             </h1>
           </div>
 
